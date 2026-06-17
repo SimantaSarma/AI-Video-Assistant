@@ -1,0 +1,45 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Audio Files
+*.mp3
+*.wav
+*.m4a
+
+# Video Files
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# Generated Outputs
+output/
+temp/
+downloads/
+chunks/
+
+# ChromaDB / Vector Store
+vector_db/
+chroma_db/
+chroma/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
